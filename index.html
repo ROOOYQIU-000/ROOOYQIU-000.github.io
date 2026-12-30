@@ -325,12 +325,17 @@ section{padding:70px 18px}
 <div style="margin-top:20px"><div style="font-size:13px;font-weight:600;margin-bottom:10px">其他联系方式</div>
 <div class="contact-social"><span>微信 @QJR</span><span>微博 @家蓉的镜头</span></div></div>
 </div>
-<form class="contact-form reveal" id="contactForm">
-<div class="form-row"><div class="form-group"><label>姓名</label><input type="text" placeholder="你的姓名" required></div>
-<div class="form-group"><label>邮箱</label><input type="email" placeholder="your@email.com" required></div></div>
-<div class="form-group"><label>主题</label><input type="text" placeholder="合作类型 / 项目介绍"></div>
-<div class="form-group"><label>留言内容</label><textarea placeholder="简单介绍一下你的需求或想法..." required></textarea></div>
-<button type="submit" class="btn-submit">发送消息 ➤</button>
+<form class="contact-form reveal" id="contactForm" action="https://formsubmit.co/ajax/643273181@qq.com" method="POST">
+<div class="form-row"><div class="form-group"><label>姓名</label><input type="text" name="name" placeholder="你的姓名" required></div>
+<div class="form-group"><label>邮箱</label><input type="email" name="email" placeholder="your@email.com" required></div></div>
+<div class="form-group"><label>主题</label><input type="text" name="subject" placeholder="合作类型 / 项目介绍"></div>
+<div class="form-group"><label>留言内容</label><textarea name="message" placeholder="简单介绍一下你的需求或想法..." required></textarea></div>
+<input type="hidden" name="_subject" value="邱家蓉作品集网站 · 新留言">
+<input type="hidden" name="_template" value="table">
+<input type="hidden" name="_captcha" value="false">
+<div style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden" aria-hidden="true"><label>请勿填写本框<input type="text" name="_honey" tabindex="-1" autocomplete="off"></label></div>
+<button type="submit" class="btn-submit" id="cfSubmit">发送消息 ➤</button>
+<p class="form-status" id="cfStatus" role="status" style="display:none;margin:12px 0 0;font-size:14px;line-height:1.7"></p>
 </form></div>
 </section>
 
@@ -439,7 +444,40 @@ certCats.forEach((c,i)=>{const b=document.createElement('button');b.className='f
 function renderCerts(list){cg.innerHTML='';list.forEach((p)=>{const d=document.createElement('div');d.className='cert-item';d.innerHTML='<img class="cert-img" src="'+p.src+'" alt="'+p.title+'" loading="lazy"><div class="cert-meta"><div class="ct">'+certCatNames[p.cat]+'</div><h4>'+p.title+' · '+p.desc+'</h4></div>';const gi=certs.indexOf(p);d.onclick=()=>openLightbox(certs,gi);cg.appendChild(d);});}
 function filterCerts(name){const map={"专业竞赛":"competition","学业综合":"academic","志愿服务":"volunteer","专业资质":"cert"};renderCerts(name==="全部"?certs:certs.filter(p=>p.cat===map[name]));}
 renderCerts(certs);
-document.getElementById('contactForm').onsubmit=function(e){e.preventDefault();const toast=document.getElementById('toast');toast.classList.add('show');this.reset();setTimeout(()=>toast.classList.remove('show'),3000);};
+(function(){
+const form=document.getElementById('contactForm');
+if(!form)return;
+const toast=document.getElementById('toast');
+const status=document.getElementById('cfStatus');
+const btn=document.getElementById('cfSubmit');
+const btnHtml=btn?btn.innerHTML:'';
+form.addEventListener('submit',async function(e){
+e.preventDefault();
+if(btn){btn.disabled=true;btn.innerHTML='发送中…';}
+if(status){status.style.display='none';status.textContent='';}
+try{
+const emailEl=form.querySelector('input[name="email"]');
+const email=emailEl?emailEl.value.trim():'';
+const fd=new FormData(form);
+if(email)fd.set('_replyto',email);
+const ctrl=new AbortController();
+const timer=setTimeout(()=>ctrl.abort(),15000);
+const resp=await fetch(form.action,{method:'POST',headers:{'Accept':'application/json'},body:fd,signal:ctrl.signal});
+clearTimeout(timer);
+let data={};
+try{data=await resp.json();}catch(_){}
+const ok=resp.ok&&(data.success===true||data.success==='true');
+if(!ok){throw new Error((data&&data.message)||'submit_failed');}
+form.reset();
+if(status){status.style.display='none';status.textContent='';}
+if(toast){toast.classList.add('show');setTimeout(()=>toast.classList.remove('show'),3500);}
+}catch(err){
+if(status){status.style.display='block';status.style.color='#c0392b';status.innerHTML='发送失败，可能是网络波动或表单尚未激活。请直接发邮件到 <a href="mailto:643273181@qq.com" style="text-decoration:underline">643273181@qq.com</a>，或加微信 @QJR。';}
+}finally{
+if(btn){btn.disabled=false;btn.innerHTML=btnHtml;}
+}
+});
+})();
 </script>
 </body>
 </html>
