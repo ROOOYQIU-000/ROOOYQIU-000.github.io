@@ -323,13 +323,13 @@ section{padding:70px 18px}
 <div class="contact-card"><div class="icon">📍</div><div><div class="label">所在地</div><div class="value">中国 · 上海</div></div></div>
 </div>
 <div style="margin-top:20px"><div style="font-size:13px;font-weight:600;margin-bottom:10px">其他联系方式</div>
-<div class="contact-social"><span>微信 @QJR</span><span>微博 @家蓉的镜头</span></div></div>
+<div class="contact-social"><span>微信 @QJR643273181</span><span>微博 @家蓉的镜头</span></div></div>
 </div>
 <div class="contact-form reveal" id="contactActions">
 <h3 style="margin:0 0 8px;font-size:20px;">想合作、约拍或招人？</h3>
 <p style="margin:0 0 20px;color:#666;font-size:14px;line-height:1.7;">直接发邮件，或复制微信号添加我，看到后会尽快回复。</p>
 <a class="btn-submit" href="mailto:643273181@qq.com" style="display:flex;align-items:center;justify-content:center;gap:8px;width:100%;box-sizing:border-box;text-decoration:none;">✉️ 发邮件到 QQ 邮箱</a>
-<button type="button" class="btn-submit" id="copyWxBtn" style="margin-top:12px;background:#ffffff;color:#111111;border:1px solid #e3e3e3;">💬 复制微信号 QJR</button>
+<button type="button" class="btn-submit" id="copyWxBtn" style="margin-top:12px;background:#ffffff;color:#111111;border:1px solid #e3e3e3;">💬 复制微信号 QJR643273181</button>
 <p id="copyTip" role="status" style="display:none;margin:14px 0 0;font-size:13px;line-height:1.7;text-align:center;"></p>
 </div></div>
 </section>
@@ -444,7 +444,7 @@ const btn=document.getElementById('copyWxBtn');
 const tip=document.getElementById('copyTip');
 if(!btn)return;
 btn.addEventListener('click',async function(){
-const wx='QJR';
+const wx='QJR643273181';
 let ok=false;
 try{
 await navigator.clipboard.writeText(wx);
@@ -463,7 +463,7 @@ document.body.removeChild(ta);
 if(tip){
 tip.style.display='block';
 tip.style.color=ok?'#1a7f37':'#c0392b';
-tip.textContent=ok?'微信号 QJR 已复制，打开微信 → 右上角“+” → 添加朋友，粘贴即可':'复制失败，请手动搜索微信号 QJR 添加';
+tip.textContent=ok?'微信号 QJR643273181 已复制，打开微信 → 右上角“+” → 添加朋友，粘贴即可':'复制失败，请手动搜索微信号 QJR643273181 添加';
 }
 });
 })();
