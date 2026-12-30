@@ -461,7 +461,7 @@ const email=emailEl?emailEl.value.trim():'';
 const fd=new FormData(form);
 if(email)fd.set('_replyto',email);
 const ctrl=new AbortController();
-const timer=setTimeout(()=>ctrl.abort(),15000);
+const timer=setTimeout(()=>ctrl.abort(),45000);
 const resp=await fetch(form.action,{method:'POST',headers:{'Accept':'application/json'},body:fd,signal:ctrl.signal});
 clearTimeout(timer);
 let data={};
