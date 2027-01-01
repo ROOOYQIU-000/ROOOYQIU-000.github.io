@@ -3,8 +3,16 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>邱家蓉 | ROOOYQIU</title>
-<meta name="description" content="视觉设计 / 纪实摄影 / 新媒体宣传">
+<title>邱家蓉 | ROOOYQIU · 视觉设计 / 纪实摄影 / 新媒体宣传</title>
+<meta name="description" content="邱家蓉（ROOOYQIU）的视觉设计 · 纪实摄影 · 新媒体宣传作品集：4 段宣传一线实践、9 篇官方媒体摄影报道、500+ 摄影作品输出。">
+<meta name="theme-color" content="#fbfbfd">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%230071e3'/><text x='32' y='45' font-family='Arial,sans-serif' font-size='38' font-weight='700' fill='%23ffffff' text-anchor='middle'>R</text></svg>">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://roooyqiu-000.github.io/">
+<meta property="og:site_name" content="邱家蓉作品集">
+<meta property="og:title" content="邱家蓉 | 视觉设计 · 纪实摄影 · 新媒体宣传">
+<meta property="og:description" content="4 段宣传一线实践、9 篇官方媒体摄影报道、500+ 摄影作品输出，设计审美 + 摄影眼 + 宣传感的复合型视觉传播者。">
+<meta name="twitter:card" content="summary">
 <style>
 *,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
 :root{--bg:#fbfbfd;--card:#fff;--text:#1d1d1f;--text2:#6e6e73;--text3:#86868b;--blue:#0071e3;--blue-h:#0077ed;--border:rgba(0,0,0,.08);--shadow:0 4px 24px rgba(0,0,0,.06);--shadow-h:0 8px 40px rgba(0,0,0,.1);--radius:18px}
@@ -155,17 +163,9 @@ section{padding:100px 22px;max-width:1024px;margin:0 auto}
 .contact-social span,.contact-social a{font-size:13px;padding:6px 16px;border-radius:980px;background:#f5f5f7;color:var(--text2);text-decoration:none;transition:background .2s}
 .contact-social a:hover{background:#e8e8ed}
 .contact-form{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:32px}
-.form-row{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:14px}
-.form-group{margin-bottom:14px}
-.form-group label{display:block;font-size:13px;font-weight:500;margin-bottom:6px}
-.form-group input,.form-group textarea{width:100%;padding:12px 16px;border:1px solid var(--border);border-radius:12px;font-size:15px;font-family:inherit;background:#f5f5f7;transition:all .2s;color:var(--text)}
-.form-group input:focus,.form-group textarea:focus{outline:none;border-color:var(--blue);background:#fff;box-shadow:0 0 0 4px rgba(0,113,227,.1)}
-.form-group textarea{resize:vertical;min-height:110px}
 .btn-submit{width:100%;padding:14px;border:none;border-radius:12px;background:var(--text);color:#fff;font-size:16px;font-weight:600;cursor:pointer;transition:all .2s;font-family:inherit}
 .btn-submit:hover{background:#000}
 footer{text-align:center;padding:40px 22px;border-top:1px solid var(--border);color:var(--text3);font-size:13px}
-.toast{position:fixed;bottom:32px;left:50%;transform:translateX(-50%) translateY(80px);background:var(--text);color:#fff;padding:14px 28px;border-radius:14px;font-size:14px;font-weight:500;z-index:3000;opacity:0;transition:all .4s;box-shadow:0 8px 32px rgba(0,0,0,.2)}
-.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
 .reveal{opacity:0;transform:translateY(30px);transition:opacity .7s ease,transform .7s ease}
 .reveal.visible{opacity:1;transform:translateY(0)}
 @media(max-width:768px){
@@ -175,7 +175,6 @@ footer{text-align:center;padding:40px 22px;border-top:1px solid var(--border);co
 .nav-links li:last-child{border-bottom:none}
 .nav-toggle{display:block}
 .about-grid,.contact-wrap{grid-template-columns:1fr;gap:32px}
-.form-row{grid-template-columns:1fr}
 .portfolio-grid{columns:2}
 .hero-stats{gap:24px}
 .hero-stat .num{font-size:28px}
@@ -189,7 +188,7 @@ section{padding:70px 18px}
 <nav class="nav" id="nav"><div class="nav-inner">
 <div class="nav-logo">邱家蓉</div>
 <ul class="nav-links" id="navLinks">
-<li><a href="#about">关于</a></li><li><a href="#experience">经历</a></li><li><a href="#reports">报道</a></li><li><a href="#honors">荣誉</a></li><li><a href="#portfolio">作品</a></li><li><a href="#contact">联系</a></li>
+<li><a href="#about">关于</a></li><li><a href="#experience">经历</a></li><li><a href="#reports">报道</a></li><li><a href="#volunteer">志愿</a></li><li><a href="#honors">荣誉</a></li><li><a href="#skills">技能</a></li><li><a href="#portfolio">作品</a></li><li><a href="#contact">联系</a></li>
 </ul>
 <button class="nav-toggle" id="navToggle"><span></span><span></span><span></span></button>
 </div></nav>
@@ -344,7 +343,6 @@ section{padding:70px 18px}
 <button class="lightbox-nav lightbox-next" id="lbNext">›</button>
 <div class="lightbox-caption"><h4 id="lbTitle"></h4><p id="lbDesc"></p></div>
 </div>
-<div class="toast" id="toast">消息已发送，感谢你的联系！</div>
 
 <script>
 const reports=[
