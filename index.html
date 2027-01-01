@@ -188,6 +188,61 @@ section{padding:70px 18px}
 .lightbox-prev{left:8px}.lightbox-next{right:8px}
 }
 @media(max-width:480px){.portfolio-grid{columns:1}}
+/* i18n-spacing-v1 */
+section{padding-block:118px}
+.section-title{margin-bottom:14px}
+.title-en{text-align:center;font-size:14px;line-height:1.7;color:var(--text3);max-width:580px;margin:0 auto 46px;font-weight:400;letter-spacing:.01em}
+.section-sub{margin-bottom:14px}
+.section-sub + .title-en{margin-bottom:46px}
+.about-grid{gap:56px}
+.about-cards{gap:18px}
+.about-card{padding:28px}
+.about-text p{margin-bottom:18px;line-height:1.78}
+.edu-box{padding:28px;margin-top:28px}
+.timeline{padding-left:34px}
+.tl-item{margin-bottom:42px}
+.tl-head{margin-bottom:8px}
+.tl-org{margin-bottom:10px}
+.tl-list li{margin-bottom:8px;line-height:1.7}
+.reports-grid,.vol-grid{gap:20px}
+.report-card{padding:24px 26px}
+.vol-card{padding:26px}
+.vol-stats{margin-bottom:34px;padding:34px 40px}
+.honor-featured{margin-bottom:48px;padding:34px 38px}
+.honor-cats{gap:28px}
+.honor-cat h3{margin-bottom:16px;padding-bottom:12px}
+.honor-list li{padding:10px 0 10px 26px;line-height:1.6}
+.cert-wall-head{margin:72px 0 28px}
+.cert-grid{gap:18px}
+.cert-meta{padding:13px 15px 15px}
+.skills-grid{gap:24px}
+.skill-card{padding:28px}
+.skill-card h3{margin-bottom:14px}
+.skill-tags{gap:8px}
+.skill-tags span{padding:5px 13px}
+.portfolio-filters{margin-bottom:38px}
+.contact-wrap{gap:52px}
+.contact-info-cards{gap:14px}
+.contact-card{padding:20px 22px}
+.contact-form{padding:36px}
+.en-inline{font-style:normal;font-weight:500;font-size:12px;letter-spacing:.05em;color:var(--text3);margin-left:9px;white-space:nowrap}
+.en-sub{display:block;font-size:11px;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:var(--text3);margin-top:4px}
+.h3-en{font-size:12px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--text3);margin-left:10px;white-space:nowrap}
+.lab-en{font-weight:400;font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--text3);opacity:.78;margin-left:7px}
+@media(max-width:768px){
+section{padding-block:76px}
+.title-en{margin-bottom:34px;font-size:13px}
+.section-sub + .title-en{margin-bottom:32px}
+.about-grid{gap:36px}
+.about-card,.edu-box{padding:24px}
+.tl-item{margin-bottom:32px}
+.vol-stats{padding:26px 24px;margin-bottom:26px}
+.honor-featured{padding:28px 24px;margin-bottom:36px}
+.honor-cats{gap:22px}
+.contact-wrap{gap:34px}
+.contact-form{padding:28px 24px}
+.en-inline,.h3-en{white-space:normal}
+}
 </style>
 </head>
 <body>
@@ -219,6 +274,7 @@ section{padding:70px 18px}
 <section id="about">
 <div class="section-label reveal">About Me</div>
 <h2 class="section-title reveal">关于我</h2>
+<p class="title-en reveal">Visual communication design, documentary photography and new-media storytelling.</p>
 <div class="about-grid">
 <div class="about-text reveal">
 <p>科班<strong>视觉传达设计</strong>出身，同时在融媒体中心、共青团、学联三个宣传阵地一线实战，积累了从内容策划、摄影摄像、后期制作到新媒体运营的全链路经验。</p>
@@ -226,9 +282,9 @@ section{padding:70px 18px}
 <div class="edu-box"><h4>上海立达学院</h4><div class="meta">视觉传达设计 · 本科 · 2023.09 - 至今</div><p>主修课程：平面设计基础、摄影与摄像、视觉传达理论、品牌形象设计</p></div>
 </div>
 <div class="about-cards">
-<div class="about-card reveal"><h4>🎨 视觉设计</h4><p>平面设计、品牌视觉、海报排版，用设计专业能力优化一切视觉呈现。</p></div>
-<div class="about-card reveal"><h4>📷 纪实摄影</h4><p>活动纪实、新闻摄影、人像采访，区级重大活动独立跟拍，素材可用率95%。</p></div>
-<div class="about-card reveal"><h4>📱 新媒体宣传</h4><p>公众号/视频号内容策划与运营，图文、短视频全流程产出，500+作品输出。</p></div>
+<div class="about-card reveal"><h4>🎨 视觉设计<span class="en-sub">Visual Design</span></h4><p>平面设计、品牌视觉、海报排版，用设计专业能力优化一切视觉呈现。</p></div>
+<div class="about-card reveal"><h4>📷 纪实摄影<span class="en-sub">Documentary Photography</span></h4><p>活动纪实、新闻摄影、人像采访，区级重大活动独立跟拍，素材可用率95%。</p></div>
+<div class="about-card reveal"><h4>📱 新媒体宣传<span class="en-sub">New Media &amp; Content</span></h4><p>公众号/视频号内容策划与运营，图文、短视频全流程产出，500+作品输出。</p></div>
 </div></div>
 </section>
 
@@ -236,18 +292,19 @@ section{padding:70px 18px}
 <div style="max-width:1024px;margin:0 auto;padding:0 22px">
 <div class="section-label reveal">Experience</div>
 <h2 class="section-title reveal">实践经历</h2>
+<p class="title-en reveal">Hands-on roles across media, youth organizations, design support and project leadership.</p>
 <div class="timeline">
-<div class="tl-item reveal"><div class="tl-head"><h3>办公室实习生</h3><span class="date">2026.07 - 2026.09</span></div><div class="tl-org">上海市崇明区妇女联合会</div>
+<div class="tl-item reveal"><div class="tl-head"><h3>办公室实习生<em class="en-inline">Office Intern</em></h3><span class="date">2026.07 - 2026.09</span></div><div class="tl-org">上海市崇明区妇女联合会</div>
 <ul class="tl-list"><li>协助办公室日常行政事务、会议筹备与纪要整理，保障机关高效运转</li><li>运用视觉设计专业能力优化活动海报、宣传物料与文档排版，提升妇联宣传视觉品质</li><li>参与妇女儿童主题活动策划执行，承担现场摄影记录与素材整理</li><li>协助公众号图文内容编辑与素材供给，支持新媒体宣传内容产出</li></ul></div>
-<div class="tl-item reveal"><div class="tl-head"><h3>摄影 · 新媒体</h3><span class="date">2026.01 - 至今</span></div><div class="tl-org">崇明共青团</div>
+<div class="tl-item reveal"><div class="tl-head"><h3>摄影 · 新媒体<em class="en-inline">Photography &amp; New Media</em></h3><span class="date">2026.01 - 至今</span></div><div class="tl-org">崇明共青团</div>
 <ul class="tl-list"><li>负责新媒体平台图文与短视频内容策划制作，聚焦青年议题与团务宣传</li><li>承担会议、志愿活动、主题宣传等场景现场摄影，累计输出高质量照片 500+ 张</li><li>搭建优化摄影素材库标签体系，检索效率提升 30%</li></ul></div>
-<div class="tl-item reveal"><div class="tl-head"><h3>摄制岗 · 新媒体</h3><span class="date">2025.09 - 至今</span></div><div class="tl-org">上海学联</div>
+<div class="tl-item reveal"><div class="tl-head"><h3>摄制岗 · 新媒体<em class="en-inline">Video Production &amp; New Media</em></h3><span class="date">2025.09 - 至今</span></div><div class="tl-org">上海学联</div>
 <ul class="tl-list"><li>完成市级学生活动现场跟拍与人物采访录制，支持 5 场大型活动影像采集</li><li>参与短视频剪辑与宣传海报设计，产出宣传内容 20+ 条</li><li>为学联官方公众号、视频号供给素材 150+ 条，保障内容更新节奏</li></ul></div>
-<div class="tl-item reveal"><div class="tl-head"><h3>实习摄影</h3><span class="date">2025.06 - 2025.09</span></div><div class="tl-org">崇明融媒体中心</div>
+<div class="tl-item reveal"><div class="tl-head"><h3>实习摄影<em class="en-inline">Photography Intern</em></h3><span class="date">2025.06 - 2025.09</span></div><div class="tl-org">崇明融媒体中心</div>
 <ul class="tl-list"><li>独立承担 3 场区级重大活动跟拍，多机位多角度构图，素材可用率达 95%</li><li>负责图片后期精修与调色，严格遵循融媒体视觉规范</li><li>优化素材分类标签体系，支撑内容生产高效流转</li></ul></div>
-<div class="tl-item reveal"><div class="tl-head"><h3>办公室助理</h3><span class="date">2024.03 - 至今</span></div><div class="tl-org">上海立达学院艺术设计学院</div>
+<div class="tl-item reveal"><div class="tl-head"><h3>办公室助理<em class="en-inline">Office Assistant</em></h3><span class="date">2024.03 - 至今</span></div><div class="tl-org">上海立达学院艺术设计学院</div>
 <ul class="tl-list"><li>支持会议活动 50+ 场，负责会务筹备、接待与纪要整理</li><li>运用设计专业能力优化办公文档与活动物料视觉排版</li><li>跨部门协作提升内部沟通效率 20%</li></ul></div>
-<div class="tl-item reveal"><div class="tl-head"><h3>项目负责人</h3><span class="date">2024.07 - 2025.10</span></div><div class="tl-org">"三下乡"社会实践 · 崇明乡村振兴</div>
+<div class="tl-item reveal"><div class="tl-head"><h3>项目负责人<em class="en-inline">Project Lead</em></h3><span class="date">2024.07 - 2025.10</span></div><div class="tl-org">"三下乡"社会实践 · 崇明乡村振兴</div>
 <ul class="tl-list"><li>统筹 3 个乡镇文化宣传与健康服务项目，带领团队服务群众 1200+ 人次</li><li>负责整体方案策划、团队分工、政府与卫生院资源对接</li><li>项目满意度 95%，获"五四优秀团学项目"，个人获"优秀个人"</li></ul></div>
 </div></div></section>
 
@@ -255,6 +312,7 @@ section{padding:70px 18px}
 <div class="section-label reveal">Published Works</div>
 <h2 class="section-title reveal">代表报道</h2>
 <p class="section-sub reveal">以上发布于「上海崇明」官方微信公众号，担任摄影</p>
+<p class="title-en reveal">Nine photojournalism features published on the official Shanghai Chongming account.</p>
 <div class="reports-grid" id="reportsGrid"></div>
 </section>
 
@@ -262,6 +320,7 @@ section{padding:70px 18px}
 <div style="max-width:1024px;margin:0 auto;padding:0 22px">
 <div class="section-label reveal">Volunteer</div>
 <h2 class="section-title reveal">志愿服务与实践</h2>
+<p class="title-en reveal">484.69 volunteer hours across major races, communities and public-welfare events.</p>
 <div class="vol-stats reveal">
 <div><span class="num">484.69</span><span class="unit">小时</span></div>
 <div class="info"><h3>累计志愿服务时长</h3><p>覆盖大型赛事医疗保障、社区服务、乡村振兴、公益展陈等多领域</p></div>
@@ -278,25 +337,26 @@ section{padding:70px 18px}
 <section id="honors">
 <div class="section-label reveal">Honors & Certificates</div>
 <h2 class="section-title reveal">荣誉与资质</h2>
+<p class="title-en reveal">Awards, scholarships, volunteer recognition and professional certifications.</p>
 <div class="honor-featured reveal">
 <div class="hf-badge">省级竞赛</div>
 <h3>未来设计师 · 全国高校数字艺术设计大赛</h3>
 <p>上海赛区本科生组 <strong>省级二等奖</strong>（NCDA · 全国艺术设计领域权威赛事）</p>
 </div>
 <div class="honor-cats">
-<div class="honor-cat reveal"><h3>专业竞赛</h3><ul class="honor-list">
+<div class="honor-cat reveal"><h3>专业竞赛<span class="h3-en">Competitions</span></h3><ul class="honor-list">
 <li><strong>未来设计师 NCDA 全国高校数字艺术设计大赛</strong> · 上海赛区省级二等奖</li>
 <li>校红十字国际应急救援大赛专业组二等奖（骨干队员）</li>
 <li>校“转角遇到你”短视频大赛优秀奖</li>
 <li>校应急救援大赛受邀担任裁判</li></ul></div>
-<div class="honor-cat reveal"><h3>学业与综合</h3><ul class="honor-list">
+<div class="honor-cat reveal"><h3>学业与综合<span class="h3-en">Academic &amp; Honors</span></h3><ul class="honor-list">
 <li><strong>综合奖学金一等奖</strong>（2025-2026学年）</li><li>校“三好学生”</li><li>校“公益之星”</li><li>综合奖学金三等奖（2023-2024学年）</li><li>优秀学生干部</li><li>五四优秀共青团员</li><li>五四优秀团学项目</li><li>“三下乡”社会实践优秀个人（2024、2025 连续两年）</li><li>“三下乡”社会实践三等奖</li><li>青马工程青媒班结课</li></ul></div>
-<div class="honor-cat reveal"><h3>志愿服务</h3><ul class="honor-list">
+<div class="honor-cat reveal"><h3>志愿服务<span class="h3-en">Volunteering</span></h3><ul class="honor-list">
 <li>上海半程马拉松 / 苏州河半马 / 上海马拉松 / 长江半马 医疗保障</li><li>长三角国际铁人三项赛、上海赛艇公开赛保障</li><li>Top Run 十公里精英赛</li><li>S创上海2024、KIC知识艺术节、制汇嘉年华 MakerFaire</li><li>豫园街道爱心寒托班、千岛潮玩展（30h）志愿服务</li><li>乡村“最美志愿者”</li><li>无偿献血志愿者</li></ul></div>
-<div class="honor-cat reveal"><h3>专业资质</h3><ul class="honor-list">
+<div class="honor-cat reveal"><h3>专业资质<span class="h3-en">Certifications</span></h3><ul class="honor-list">
 <li>上海市 AED 急救员课程导师</li><li>上海市 AED 急救员</li><li>美国心脏协会 AHA Heartsaver CPR AED</li><li>中国红十字会救护员（初级）</li><li>上海市社会体育指导员（多方向）</li><li>篮球 / 田径项目三级裁判员</li><li>轻型民用无人驾驶航空器（无人机）安全操控理论合格</li><li>普通话水平测试二级乙等</li></ul></div>
 </div>
-<div class="cert-wall-head reveal"><h3>荣誉证书墙</h3><p>全部证书原件扫描 · 点击可查看大图</p></div>
+<div class="cert-wall-head reveal"><h3>荣誉证书墙<span class="h3-en">Certificate Gallery</span></h3><p>全部证书原件扫描 · 点击可查看大图</p></div>
 <div class="cert-filters reveal" id="certFilters"></div>
 <div class="cert-grid" id="certGrid"></div>
 </section>
@@ -305,16 +365,18 @@ section{padding:70px 18px}
 <div style="max-width:1024px;margin:0 auto;padding:0 22px">
 <div class="section-label reveal">Skills</div>
 <h2 class="section-title reveal">专业技能</h2>
+<p class="title-en reveal">Design, photography, video, new-media operations and workplace skills.</p>
 <div class="skills-grid">
-<div class="skill-card reveal"><div class="skill-icon">🎨</div><h3>视觉设计</h3><div class="skill-tags"><span>平面设计</span><span>品牌视觉</span><span>海报排版</span><span>文档优化</span></div></div>
-<div class="skill-card reveal"><div class="skill-icon">📷</div><h3>摄影摄像</h3><div class="skill-tags"><span>活动纪实</span><span>新闻摄影</span><span>人像采访</span><span>无人机航拍</span><span>后期精修</span></div></div>
-<div class="skill-card reveal"><div class="skill-icon">📱</div><h3>新媒体宣传</h3><div class="skill-tags"><span>内容策划</span><span>图文编辑</span><span>短视频剪辑</span><span>公众号运营</span><span>素材库管理</span></div></div>
-<div class="skill-card reveal"><div class="skill-icon">🤝</div><h3>综合能力</h3><div class="skill-tags"><span>Office 办公</span><span>会务组织</span><span>跨部门协调</span><span>活动策划</span><span>团队管理</span></div></div>
+<div class="skill-card reveal"><div class="skill-icon">🎨</div><h3>视觉设计<span class="en-sub">Visual Design</span></h3><div class="skill-tags"><span>平面设计</span><span>品牌视觉</span><span>海报排版</span><span>文档优化</span></div></div>
+<div class="skill-card reveal"><div class="skill-icon">📷</div><h3>摄影摄像<span class="en-sub">Photography &amp; Video</span></h3><div class="skill-tags"><span>活动纪实</span><span>新闻摄影</span><span>人像采访</span><span>无人机航拍</span><span>后期精修</span></div></div>
+<div class="skill-card reveal"><div class="skill-icon">📱</div><h3>新媒体宣传<span class="en-sub">New Media Operations</span></h3><div class="skill-tags"><span>内容策划</span><span>图文编辑</span><span>短视频剪辑</span><span>公众号运营</span><span>素材库管理</span></div></div>
+<div class="skill-card reveal"><div class="skill-icon">🤝</div><h3>综合能力<span class="en-sub">Core Skills</span></h3><div class="skill-tags"><span>Office 办公</span><span>会务组织</span><span>跨部门协调</span><span>活动策划</span><span>团队管理</span></div></div>
 </div></div></section>
 
 <section id="portfolio">
 <div class="section-label reveal">Photography Portfolio</div>
 <h2 class="section-title reveal">摄影作品集</h2>
+<p class="title-en reveal">Selected photography — landscapes, architecture, wildlife, streets and people.</p>
 <div class="portfolio-filters reveal" id="portfolioFilters"></div>
 <div class="portfolio-grid" id="portfolioGrid"></div>
 </section>
@@ -323,14 +385,15 @@ section{padding:70px 18px}
 <div class="section-label reveal">Get In Touch</div>
 <h2 class="section-title reveal">合作与交流</h2>
 <p class="section-sub reveal">有宣传合作、拍摄邀约或任何想法，欢迎随时联系</p>
+<p class="title-en reveal">For collaborations, shoots, internships or opportunities, feel free to get in touch.</p>
 <div class="contact-wrap">
 <div class="reveal">
 <div class="contact-info-cards">
-<div class="contact-card"><div class="icon">✉️</div><div><div class="label">邮箱</div><div class="value">643273181@qq.com</div></div></div>
-<div class="contact-card"><div class="icon">📞</div><div><div class="label">电话</div><div class="value">157 2127 9800</div></div></div>
-<div class="contact-card"><div class="icon">📍</div><div><div class="label">所在地</div><div class="value">中国 · 上海</div></div></div>
+<div class="contact-card"><div class="icon">✉️</div><div><div class="label">邮箱<span class="lab-en">Email</span></div><div class="value">643273181@qq.com</div></div></div>
+<div class="contact-card"><div class="icon">📞</div><div><div class="label">电话<span class="lab-en">Phone</span></div><div class="value">157 2127 9800</div></div></div>
+<div class="contact-card"><div class="icon">📍</div><div><div class="label">所在地<span class="lab-en">Based in</span></div><div class="value">中国 · 上海</div></div></div>
 </div>
-<div style="margin-top:20px"><div style="font-size:13px;font-weight:600;margin-bottom:10px">其他联系方式</div>
+<div style="margin-top:20px"><div style="font-size:13px;font-weight:600;margin-bottom:10px">其他联系方式<span class="lab-en">Other Channels</span></div>
 <div class="contact-social"><span>微信 @QJR643273181</span><a href="https://v.douyin.com/nLAabHD60Po/" target="_blank" rel="noopener noreferrer">抖音 @ROOOYQIU</a></div></div>
 </div>
 <div class="contact-form reveal" id="contactActions">
