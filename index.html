@@ -41,12 +41,15 @@ section{padding:100px 22px;max-width:1024px;margin:0 auto}
 .hero-badge::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--blue);animation:pulse 2s infinite}
 @keyframes pulse{0%,100%{opacity:1}50%{opacity:.4}}
 .hero h1{font-size:clamp(48px,9vw,96px);font-weight:800;letter-spacing:-.04em;line-height:1;background:linear-gradient(135deg,#1d1d1f 30%,#6e6e73);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;margin-bottom:16px}
-.hero-role{font-size:clamp(18px,3vw,28px);font-weight:600;margin-bottom:12px}
-.hero-tagline{font-size:clamp(15px,2vw,19px);color:var(--text2);max-width:480px;margin:0 auto 40px}
-.hero-stats{display:flex;gap:40px;justify-content:center;flex-wrap:wrap;margin-top:48px}
+.hero-role{font-size:clamp(18px,3vw,28px);font-weight:600;margin-bottom:8px}
+.hero-role-en{font-size:clamp(10px,1.3vw,12px);font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--text3);margin-bottom:18px}
+.hero-tagline{font-size:clamp(15px,2vw,19px);color:var(--text2);max-width:480px;margin:0 auto 10px}
+.hero-tagline-en{font-size:clamp(12px,1.5vw,14px);line-height:1.7;color:var(--text3);max-width:520px;margin:0 auto 38px}
+.hero-stats{display:flex;gap:40px;justify-content:center;flex-wrap:wrap;margin-top:44px}
 .hero-stat{text-align:center}
 .hero-stat .num{font-size:36px;font-weight:700;letter-spacing:-.02em;background:linear-gradient(135deg,#0071e3,#42a5f5);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
 .hero-stat .label{font-size:13px;color:var(--text3);margin-top:2px}
+.hero-stat .label-en{display:block;font-size:10px;line-height:1.4;letter-spacing:.05em;color:var(--text3);opacity:.72;margin-top:3px;text-transform:uppercase;white-space:nowrap}
 .scroll-hint{position:absolute;bottom:32px;left:50%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:6px;color:var(--text3);font-size:11px;animation:bounce 2s infinite}
 @keyframes bounce{0%,100%{transform:translateX(-50%) translateY(0)}50%{transform:translateX(-50%) translateY(6px)}}
 .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
@@ -178,6 +181,9 @@ footer{text-align:center;padding:40px 22px;border-top:1px solid var(--border);co
 .portfolio-grid{columns:2}
 .hero-stats{gap:24px}
 .hero-stat .num{font-size:28px}
+.hero-role-en{letter-spacing:.1em;margin-bottom:14px}
+.hero-tagline-en{margin-bottom:28px}
+.hero-stats{margin-top:32px;gap:22px 20px}
 section{padding:70px 18px}
 .lightbox-prev{left:8px}.lightbox-next{right:8px}
 }
@@ -197,14 +203,16 @@ section{padding:70px 18px}
 <div class="hero-badge">Available for opportunities</div>
 <h1>邱家蓉</h1>
 <div class="hero-role">视觉设计 · 纪实摄影 · 新媒体宣传</div>
+<div class="hero-role-en">Visual Design · Documentary Photography · New Media</div>
 <p class="hero-tagline">以设计思维做视觉内容，以镜头语言讲品牌故事。<br>横跨「策划 — 拍摄 — 后期 — 运营」全链路的复合型视觉传播者。</p>
+<p class="hero-tagline-en">Design-led visuals and camera-driven storytelling across the full pipeline — planning, shooting, editing and operations.</p>
 <div class="hero-stats">
-<div class="hero-stat"><div class="num">4</div><div class="label">宣传一线实践</div></div>
-<div class="hero-stat"><div class="num">9</div><div class="label">官方媒体报道</div></div>
-<div class="hero-stat"><div class="num">500+</div><div class="label">摄影作品输出</div></div>
-<div class="hero-stat"><div class="num">1200+</div><div class="label">项目服务人次</div></div>
+<div class="hero-stat"><div class="num">4</div><div class="label">宣传一线实践<span class="label-en">Frontline Comms Roles</span></div></div>
+<div class="hero-stat"><div class="num">9</div><div class="label">官方媒体报道<span class="label-en">Official Media Features</span></div></div>
+<div class="hero-stat"><div class="num">500+</div><div class="label">摄影作品输出<span class="label-en">Photos Delivered</span></div></div>
+<div class="hero-stat"><div class="num">1200+</div><div class="label">项目服务人次<span class="label-en">People Served</span></div></div>
 </div></div>
-<div class="scroll-hint"><span>向下滚动</span>
+<div class="scroll-hint"><span>向下滚动 · SCROLL</span>
 <svg width="16" height="24" viewBox="0 0 16 24" fill="none"><rect x="1" y="1" width="14" height="22" rx="7" stroke="currentColor" stroke-width="1.5"/><circle cx="8" cy="8" r="2" fill="currentColor"/></svg></div>
 </section>
 
